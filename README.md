@@ -8,7 +8,7 @@ Adds three things Contact Form 7 doesn't have, inside the form you already use:
 
 You turn it on per form with one switch. There's nothing to rebuild, no extra pages, and no shortcodes to move.
 
-> Submitted to the WordPress.org plugin directory (currently in review).
+> Published in the WordPress.org plugin directory.
 
 ## Why I built it
 
